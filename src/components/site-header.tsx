@@ -19,7 +19,7 @@ export function SiteHeader() {
         </nav>
         <div className="header-actions">
           <Link href="/login" className="header-signin">Console login</Link>
-          <Link href="/platform" className="btn btn-dark btn-sm">Explore platform <ArrowUpRight size={16} /></Link>
+          <Link href="/platform" className="btn btn-dark btn-sm">Explore architecture <ArrowUpRight size={16} /></Link>
         </div>
         <details className="mobile-menu">
           <summary aria-label="Open menu"><Menu size={22} /></summary>

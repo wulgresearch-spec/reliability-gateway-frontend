@@ -20,13 +20,13 @@ export default function HomePage() {
       <section className="hero-section">
         <div className="container hero-grid">
           <div className="hero-copy">
-            <span className="announce"><span className="announce-dot" /> BUILT FOR PRODUCTION-MINDED AI TEAMS <ChevronRight size={15}/></span>
-            <h1>AI is powerful.<br/><span>Reliability is</span><br/>non-negotiable.</h1>
-            <p className="hero-description">One deliberate boundary between your application and AI models. Govern every request, validate every response, and keep the infrastructure in your control.</p>
-            <div className="hero-actions"><Link className="btn btn-dark btn-lg" href="/platform">Explore the platform <ArrowUpRight size={18}/></Link><Link className="btn btn-outline btn-lg" href="/how-it-works">See how it works <ArrowRight size={18}/></Link></div>
+            <span className="announce"><span className="announce-dot" /> ENTERPRISE AI ARCHITECTURE <ChevronRight size={15}/></span>
+            <h1>Continuous precision.<br/><span>Built for critical AI scale.</span></h1>
+            <p className="hero-description">Orchestrate model requests, enforce policy, and validate response integrity through one deliberate execution boundary. Your application stays in control.</p>
+            <div className="hero-actions"><Link className="btn btn-dark btn-lg" href="/platform">Explore architecture <ArrowUpRight size={18}/></Link><Link className="btn btn-outline btn-lg" href="/how-it-works">See how it works <ArrowRight size={18}/></Link></div>
             <div className="hero-footnote"><span><CheckCheck size={16}/> Ordered execution</span><span><CheckCheck size={16}/> Provider-aware</span><span><CheckCheck size={16}/> Auditable by design</span></div>
           </div>
-          <div className="hero-art"><div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/><PipelinePreview/></div>
+          <div className="hero-art"><div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/><PipelinePreview/><div className="hero-topology" aria-label="Illustrative provider routing topology"><span className="diagram-label">ROUTING TOPOLOGY / SAMPLE</span><div className="topology-network"><i/><i/><i/><i/><i/><i/><i/></div><small>Policy-controlled provider paths</small></div><div className="hero-telemetry" aria-label="Illustrative telemetry chart"><span className="diagram-label">TELEMETRY / ILLUSTRATION</span><svg viewBox="0 0 220 65" role="img" aria-label="Example undulating signal; not actual uptime or latency measurements"><path d="M0 55H220M0 28H220M44 0V65M88 0V65M132 0V65M176 0V65" stroke="#536d8a" strokeOpacity=".4" strokeWidth=".7" fill="none"/><path d="M1 48L21 42L43 47L65 29L89 34L110 21L133 27L154 17L177 19L200 10L219 6" fill="none" stroke="#77d5b1" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/><g fill="#77d5b1"><circle cx="65" cy="29" r="3"/><circle cx="133" cy="27" r="3"/><circle cx="200" cy="10" r="3"/></g></svg><small>Example signal • Not live data</small></div></div>
         </div>
       </section>
       <section className="facts-strip" aria-label="Platform characteristics"><div className="container facts-grid">

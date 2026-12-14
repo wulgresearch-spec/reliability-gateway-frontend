@@ -11,8 +11,8 @@ const checks = [
 export function PipelinePreview({ compact = false }: { compact?: boolean }) {
   return (
     <div className={`pipeline-visual ${compact ? "pipeline-compact" : ""}`} aria-label="Illustrative successful AI request through the gateway">
-      <div className="pipeline-topline"><span className="pipeline-dot-group"><i /><i /><i /></span><span>REQUEST PATH / ILLUSTRATION</span><Radio size={15}/></div>
-      <div className="pipeline-intro"><div className="pipeline-intro-icon"><LockKeyhole size={21}/></div><div><span className="pipeline-overline">CONTROLLED EXECUTION</span><h3>Every stage. One boundary.</h3></div></div>
+      <div className="pipeline-topline"><span className="pipeline-dot-group"><i /><i /><i /></span><span>PIPELINE ARCHITECTURE / SAMPLE</span><Radio size={15}/></div>
+      <div className="pipeline-intro"><div className="pipeline-intro-icon"><LockKeyhole size={21}/></div><div><span className="pipeline-overline">CONTROLLED EXECUTION</span><h3>Every stage. Unified integrity.</h3></div></div>
       <div className="pipeline-incoming"><span>Application request</span><ArrowRight size={17}/><span>AI provider</span></div>
       <div className="pipeline-connector"><ArrowDown size={15}/></div>
       <div className="pipeline-checks">
@@ -25,7 +25,7 @@ export function PipelinePreview({ compact = false }: { compact?: boolean }) {
           </div>
         ))}
       </div>
-      <div className="pipeline-result"><span className="result-icon"><Check size={19}/></span><div><strong>Response verified</strong><span>Safe to hand back to the application</span></div><span className="result-simulated">SAMPLE</span></div>
+      <div className="pipeline-result"><span className="result-icon"><Check size={19}/></span><div><strong>Illustrative verification</strong><span>Example completed request path</span></div><span className="result-simulated">SAMPLE</span></div>
       <p className="pipeline-disclaimer">Illustrative flow · Not live telemetry</p>
     </div>
   );
