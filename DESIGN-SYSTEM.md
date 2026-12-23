@@ -1,24 +1,25 @@
-# Enterprise Architecture Design System — Production UI Refresh
+# Reliability Gateway — Navy editorial design system
 
-Date: 2026-12-14
-Scope: marketing homepage, Platform, How it works, Solutions, Developers, Contact, login and console visual consistency via shared CSS tokens. Existing route contents and BFF/auth logic remain intact.
+Date: 2026-12-24
+Scope: Public marketing homepage, Platform, How it works, Solutions, Developers, Contact, and shared palette alignment on login and console. No changes to authentication, API routes, backend execution, or environment variables.
 
-## Approved direction
-- Ice Canvas `#F0F5FA` for the page background and subtle architectural grid.
-- Midnight Navy `#162A4A` for typography, primary actions and immersive sections.
-- Deep Card Slate `#223759` for structured pipeline cards and operator navigation.
-- Slate Steel `#62748E` for metadata and secondary text.
-- Verified Emerald `#2E8B6E` reserved for positive states and small indicators.
-- Restrained radius (14px), crisp 1px borders, diffused shadows, accessible focus states, common fonts and mobile stacking.
+## Design language
 
-## Visual language and copy discipline
-- Homepage: “Continuous precision. Built for critical AI scale.”; request-path diagram with two floating **illustrative** cards (routing topology and telemetry signal), and clear sample labels.
-- All marketing pages share the same header, hero surface, typography, cards, buttons and dark callout sections.
-- Login and operator console share core palette while keeping auth and API routes unchanged.
-- No unsupported live uptime, low-latency, reliability guarantee, or production-security claim is presented as measured fact.
-- Routing links remain functional. SVG is decorative example telemetry; the diagram is not real provider streaming.
+- Deep navy `#0c1b34` and midnight navy `#142b4b` for hero, navigation and callouts.
+- White `#ffffff` for narrative sections and product illustration panels; pale navy-tinted `#f1f5fa` for secondary surfaces.
+- Slate navy `#50627a` for supporting copy, navy accent `#315b87` for editorial highlighted text, light blue `#b9d3f1` for emphasis on dark surfaces.
+- Manrope headings and Inter body text (existing self-hosted Next.js font pipeline), restrained rounding and pill-shaped marketing calls to action.
+- No decorative iconography in marketing navigation or new homepage sections. The authenticated console retains functional status and operation icons for usability.
 
-## Release verification
-- Run GitHub frontend CI: typecheck, lint, Next.js build.
-- Confirm Vercel project `reliability-gateway-frontend` and its existing production branch `develop` points to the same SHA before claiming production acceptance.
-- Validate homepage and routes `/platform`, `/how-it-works`, `/solutions`, `/docs`, `/contact`, `/login`; operator console still requires authentication.
+## Homepage narrative
+
+1. Navy split hero with illustrative request lifecycle panel and six concise Gateway capabilities.
+2. White split request-orchestration section with readable request, configured response checks and execution-summary panels.
+3. White reversed evidence section with an accessible native HTML table and supporting evidence cards.
+4. Ordered 12-stage execution path, documentation, solution and protected-console links.
+
+All illustration text is rendered directly as HTML (not screenshots). Sample status, request IDs and evidence are explicitly illustrative, and there are no claimed accuracy, uptime, customer, revenue, or performance numbers. No third-party branding, copy or financial examples are reused. The application remains responsible for factual and business verification.
+
+## Verification
+
+Run Frontend CI (typecheck, lint, Next.js build). Review desktop and mobile widths across the public pages and login. Confirm the existing protected console routes and backend proxy remain unchanged. Do not treat preview deployment as production acceptance.
