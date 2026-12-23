@@ -104,8 +104,8 @@ export default function HomePage() {
           <div className="rg-hero-grid">
             <div className="rg-hero-copy">
               <p className="rg-hero-kicker">Enterprise AI reliability infrastructure</p>
-              <h1>Reliable AI starts with <span>controlled execution.</span></h1>
-              <p>Orchestrate model requests, enforce configured policy and validate response integrity through a single execution boundary. Your application stays in control.</p>
+              <h1>Control AI execution. <span>Validate the result.</span></h1>
+              <p>Orchestrate model requests, enforce policy and validate response integrity through one controlled boundary. Your application stays in control.</p>
               <div className="rg-actions">
                 <Link href="/platform" className="btn rg-btn-primary">Explore the platform</Link>
                 <Link href="/contact" className="btn rg-btn-secondary">Contact us</Link>
