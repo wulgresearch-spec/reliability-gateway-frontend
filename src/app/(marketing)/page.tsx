@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const capabilities = [
@@ -147,6 +148,26 @@ export default function HomePage() {
           <div className="rg-architecture-heading"><h2>Twelve stages. One accountable path.</h2><p>The Java Data Plane defines an ordered execution sequence. Actual enforcement depends on the configured policies and adapters.</p></div>
           <ol className="rg-stage-list">{stages.map(stage => <li key={stage}>{stage}</li>)}</ol>
           <div className="rg-actions"><Link href="/how-it-works" className="btn btn-dark">Explore the request journey</Link><Link href="/docs" className="btn btn-outline">Developer documentation</Link></div>
+        </div>
+      </section>
+      <section className="section-white" aria-label="Illustrative business collaboration">
+        <div className="container grid grid-cols-1 items-start gap-4 py-12 md:grid-cols-[3fr_1.78fr]">
+          <Image
+            src="/media/handshake-hero.jpg"
+            alt="Two business professionals shaking hands against a navy background"
+            width={2172}
+            height={724}
+            sizes="(max-width: 767px) 100vw, 62vw"
+            className="block h-auto w-full rounded-2xl"
+          />
+          <Image
+            src="/media/team-agreement.jpg"
+            alt="Business professionals shaking hands as colleagues applaud"
+            width={1500}
+            height={844}
+            sizes="(max-width: 767px) 100vw, 38vw"
+            className="block h-auto w-full rounded-2xl"
+          />
         </div>
       </section>
       <section className="section section-white rg-bottom">
